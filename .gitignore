@@ -1,0 +1,9 @@
+# 运行时生成的验证报告
+reports/*.html
+reports/*.json
+
+# 自定义配置（示例配置 config.example.json 仍会提交）
+my-config.json
+
+# Node
+node_modules/
