@@ -1,0 +1,21 @@
+{
+  "project": "my-project",
+  "root": ".",
+  "targets": [
+    {
+      "name": "后端健康检查",
+      "url": "http://127.0.0.1:3001/health",
+      "method": "GET",
+      "expectStatus": 200,
+      "assert": "json.ok === true"
+    },
+    {
+      "name": "前端首页",
+      "url": "http://127.0.0.1:5173/",
+      "method": "GET",
+      "expectStatus": 200,
+      "assert": "body.includes('app')"
+    }
+  ],
+  "files": ["README.md", "verify.mjs"]
+}
